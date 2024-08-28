@@ -1,0 +1,1 @@
+Bienvenidos a la creación del primer proyecto para el curso de Análisis de algoritmos, perteneciente a la maya de estudio de la carrera de Ingeniería en Computación del Instituto Tecnológico de Costa Rica
